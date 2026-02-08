@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login & Signup - ShopZen</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top shadow-sm">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="bi bi-cart-fill"></i> ShopZen
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center gap-3">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="products.html">Products</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="cart.html">
+                            <i class="bi bi-bag-check"></i> Cart
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <button class="btn btn-sm btn-light" id="themeToggle" title="Toggle Dark/Light Mode">
+                            <i class="bi bi-moon"></i>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Auth Section -->
+    <section class="auth-section py-5 bg-light d-flex align-items-center" style="min-height: calc(100vh - 80px);">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 col-md-10 col-sm-12">
+                    <div class="card border-0 shadow-lg">
+                        <div class="row g-0">
+                            <!-- Branding Side -->
+                            <div class="col-md-6 d-none d-md-flex align-items-center justify-content-center" style="background: linear-gradient(135deg, #0FB9B1 0%, #E0F7F6 100%); min-height: 500px;">
+                                <div class="text-center text-white">
+                                    <i class="bi bi-cart-check display-1 mb-4" style="color: #F5B700;"></i>
+                                    <h2 class="fw-bold mb-3">Welcome to ShopZen</h2>
+                                    <p class="lead">Premium shopping experience awaits you</p>
+                                </div>
+                            </div>
+
+                            <!-- Form Side -->
+                            <div class="col-md-6 p-5">
+                                <!-- Tabs -->
+                                <ul class="nav nav-tabs mb-4 border-0" role="tablist">
+                                    <li class="nav-item flex-grow-1" role="presentation">
+                                        <button class="nav-link active w-100 fw-bold border-0 rounded-top" id="login-tab" data-bs-toggle="tab" data-bs-target="#login" type="button" role="tab" style="background-color: #f8f9fa;">
+                                            <i class="bi bi-box-arrow-in-right"></i> Login
+                                        </button>
+                                    </li>
+                                    <li class="nav-item flex-grow-1" role="presentation">
+                                        <button class="nav-link w-100 fw-bold border-0 rounded-top" id="signup-tab" data-bs-toggle="tab" data-bs-target="#signup" type="button" role="tab" style="background-color: #f8f9fa;">
+                                            <i class="bi bi-person-plus"></i> Sign Up
+                                        </button>
+                                    </li>
+                                </ul>
+
+                                <!-- Tab Content -->
+                                <div class="tab-content">
+                                    <!-- Login Form -->
+                                    <div class="tab-pane fade show active" id="login" role="tabpanel">
+                                        <h3 class="fw-bold mb-4">Sign In to Your Account</h3>
+                                        <form>
+                                            <!-- Email -->
+                                            <div class="mb-3">
+                                                <label class="form-label fw-bold">Email Address</label>
+                                                <div class="input-group">
+                                                    <span class="input-group-text bg-light border-0">
+                                                        <i class="bi bi-envelope text-primary-custom"></i>
+                                                    </span>
+                                                    <input type="email" class="form-control border-start-0" placeholder="your@email.com" required>
+                                                </div>
+                                            </div>
+
+                                            <!-- Password -->
+                                            <div class="mb-3">
+                                                <label class="form-label fw-bold">Password</label>
+                                                <div class="input-group">
+                                                    <span class="input-group-text bg-light border-0">
+                                                        <i class="bi bi-lock text-primary-custom"></i>
+                                                    </span>
+                                                    <input type="password" class="form-control border-start-0" placeholder="Enter password" required>
+                                                </div>
+                                            </div>
+
+                                            <!-- Remember Me & Forgot Password -->
+                                            <div class="d-flex justify-content-between align-items-center mb-4">
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" id="rememberMe">
+                                                    <label class="form-check-label" for="rememberMe">Remember me</label>
+                                                </div>
+                                                <a href="#" class="text-primary-custom text-decoration-none small fw-bold">Forgot Password?</a>
+                                            </div>
+
+                                            <!-- Login Button -->
+                                            <button type="submit" class="btn btn-primary-custom w-100 btn-lg mb-3 fw-bold">
+                                                <i class="bi bi-box-arrow-in-right"></i> Sign In
+                                            </button>
+
+                                            <!-- Social Login -->
+                                            <p class="text-center text-muted small mb-3">Or continue with</p>
+                                            <div class="d-flex gap-2 mb-4">
+                                                <button type="button" class="btn btn-outline-secondary flex-grow-1">
+                                                    <i class="bi bi-google"></i> Google
+                                                </button>
+                                                <button type="button" class="btn btn-outline-secondary flex-grow-1">
+                                                    <i class="bi bi-facebook"></i> Facebook
+                                                </button>
+                                            </div>
+                                        </form>
+                                    </div>
+
+                                    <!-- Signup Form -->
+                                    <div class="tab-pane fade" id="signup" role="tabpanel">
+                                        <h3 class="fw-bold mb-4">Create New Account</h3>
+                                        <form>
+                                            <!-- Full Name -->
+                                            <div class="mb-3">
+                                                <label class="form-label fw-bold">Full Name</label>
+                                                <div class="input-group">
+                                                    <span class="input-group-text bg-light border-0">
+                                                        <i class="bi bi-person text-primary-custom"></i>
+                                                    </span>
+                                                    <input type="text" class="form-control border-start-0" placeholder="John Doe" required>
+                                                </div>
+                                            </div>
+
+                                            <!-- Email -->
+                                            <div class="mb-3">
+                                                <label class="form-label fw-bold">Email Address</label>
+                                                <div class="input-group">
+                                                    <span class="input-group-text bg-light border-0">
+                                                        <i class="bi bi-envelope text-primary-custom"></i>
+                                                    </span>
+                                                    <input type="email" class="form-control border-start-0" placeholder="your@email.com" required>
+                                                </div>
+                                            </div>
+
+                                            <!-- Password -->
+                                            <div class="mb-3">
+                                                <label class="form-label fw-bold">Password</label>
+                                                <div class="input-group">
+                                                    <span class="input-group-text bg-light border-0">
+                                                        <i class="bi bi-lock text-primary-custom"></i>
+                                                    </span>
+                                                    <input type="password" class="form-control border-start-0" placeholder="Create password" required>
+                                                </div>
+                                            </div>
+
+                                            <!-- Confirm Password -->
+                                            <div class="mb-3">
+                                                <label class="form-label fw-bold">Confirm Password</label>
+                                                <div class="input-group">
+                                                    <span class="input-group-text bg-light border-0">
+                                                        <i class="bi bi-lock text-primary-custom"></i>
+                                                    </span>
+                                                    <input type="password" class="form-control border-start-0" placeholder="Confirm password" required>
+                                                </div>
+                                            </div>
+
+                                            <!-- Terms & Conditions -->
+                                            <div class="form-check mb-4">
+                                                <input class="form-check-input" type="checkbox" id="agreeTerms" required>
+                                                <label class="form-check-label" for="agreeTerms">
+                                                    I agree to the <a href="#" class="text-primary-custom text-decoration-none">Terms & Conditions</a>
+                                                </label>
+                                            </div>
+
+                                            <!-- Signup Button -->
+                                            <button type="submit" class="btn btn-primary-custom w-100 btn-lg mb-3 fw-bold">
+                                                <i class="bi bi-person-plus"></i> Create Account
+                                            </button>
+
+                                            <!-- Social Signup -->
+                                            <p class="text-center text-muted small mb-3">Or continue with</p>
+                                            <div class="d-flex gap-2">
+                                                <button type="button" class="btn btn-outline-secondary flex-grow-1">
+                                                    <i class="bi bi-google"></i> Google
+                                                </button>
+                                                <button type="button" class="btn btn-outline-secondary flex-grow-1">
+                                                    <i class="bi bi-facebook"></i> Facebook
+                                                </button>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Additional Info -->
+                    <div class="text-center mt-4">
+                        <p class="text-muted">Having trouble logging in? <a href="#" class="text-primary-custom text-decoration-none fw-bold">Get help</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row g-4 mb-4">
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="fw-bold mb-3">About NoorCart</h5>
+                    <p class="text-muted small">Premium e-commerce platform offering the finest selection of products with exceptional customer service.</p>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="fw-bold mb-3">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="products.html" class="text-muted text-decoration-none small">Products</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none small">About Us</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none small">Contact</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none small">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="fw-bold mb-3">Support</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-muted text-decoration-none small">Help Center</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none small">Shipping Info</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none small">Returns</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none small">Track Order</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="fw-bold mb-3">Contact Info</h5>
+                    <p class="text-muted small mb-2">
+                        <i class="bi bi-telephone"></i> +1 (555) 123-4567
+                    </p>
+                    <p class="text-muted small mb-2">
+                        <i class="bi bi-envelope"></i> support@shopzen.com
+                    </p>
+                </div>
+            </div>
+            <hr class="border-secondary">
+            <div class="text-center text-muted small">
+                <p>&copy; 2026 ShopZen. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
+</body>
+</html>

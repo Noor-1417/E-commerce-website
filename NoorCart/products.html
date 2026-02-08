@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - ShopZen</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top shadow-sm">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="bi bi-cart-fill"></i> ShopZen
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center gap-3">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="products.html">Products</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="cart.html">
+                            <i class="bi bi-bag-check"></i> Cart
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="login-signup.html">Login</a>
+                    </li>
+                    <li class="nav-item">
+                        <button class="btn btn-sm btn-light" id="themeToggle" title="Toggle Dark/Light Mode">
+                            <i class="bi bi-moon"></i>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header py-5 text-white">
+                <div class="container">
+            <h1 class="display-5 fw-bold">Our Products</h1>
+            <p class="lead">Explore our wide range of premium products</p>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="py-5 bg-light">
+        <div class="container-fluid px-4">
+            <div class="row">
+                <!-- Sidebar Filters -->
+                <div class="col-lg-3 col-md-4 mb-4">
+                    <div class="sidebar-filters card border-0 shadow-sm">
+                        <!-- Search -->
+                        <div class="card-body pb-0">
+                            <h5 class="fw-bold mb-3">Search</h5>
+                            <div class="input-group mb-4">
+                                <input type="text" class="form-control" placeholder="Search products..." id="searchInput">
+                                <button class="btn btn-primary-custom" type="button">
+                                    <i class="bi bi-search"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <hr>
+
+                        <!-- Category Filter -->
+                        <div class="card-body pb-0">
+                            <h5 class="fw-bold mb-3">Category</h5>
+                            <div class="form-check mb-2">
+                                <input class="form-check-input" type="checkbox" id="cat1">
+                                <label class="form-check-label" for="cat1">All Products</label>
+                            </div>
+                            <div class="form-check mb-2">
+                                <input class="form-check-input" type="checkbox" id="cat2">
+                                <label class="form-check-label" for="cat2">Electronics</label>
+                            </div>
+                            <div class="form-check mb-2">
+                                <input class="form-check-input" type="checkbox" id="cat3">
+                                <label class="form-check-label" for="cat3">Fashion</label>
+                            </div>
+                            <div class="form-check mb-2">
+                                <input class="form-check-input" type="checkbox" id="cat4">
+                                <label class="form-check-label" for="cat4">Accessories</label>
+                            </div>
+                            <div class="form-check mb-4">
+                                <input class="form-check-input" type="checkbox" id="cat5">
+                                <label class="form-check-label" for="cat5">Home & Garden</label>
+                            </div>
+                        </div>
+
+                        <hr>
+
+                        <!-- Price Filter -->
+                        <div class="card-body pb-0">
+                            <h5 class="fw-bold mb-3">Price Range</h5>
+                            <input type="range" class="form-range" min="0" max="1000" id="priceRange">
+                            <div class="d-flex justify-content-between mt-2 small">
+                                <span>$0</span>
+                                <span id="priceValue">$1000</span>
+                            </div>
+                        </div>
+
+                        <hr>
+
+                        <!-- Rating Filter -->
+                        <div class="card-body pb-0">
+                            <h5 class="fw-bold mb-3">Rating</h5>
+                            <div class="form-check mb-2">
+                                <input class="form-check-input" type="checkbox" id="rating5">
+                                <label class="form-check-label" for="rating5">
+                                    <i class="bi bi-star-fill text-warning"></i> 5 Star
+                                </label>
+                            </div>
+                            <div class="form-check mb-2">
+                                <input class="form-check-input" type="checkbox" id="rating4">
+                                <label class="form-check-label" for="rating4">
+                                    <i class="bi bi-star-fill text-warning"></i> 4 Star & Up
+                                </label>
+                            </div>
+                            <div class="form-check mb-2">
+                                <input class="form-check-input" type="checkbox" id="rating3">
+                                <label class="form-check-label" for="rating3">
+                                    <i class="bi bi-star-fill text-warning"></i> 3 Star & Up
+                                </label>
+                            </div>
+                            <div class="form-check mb-4">
+                                <input class="form-check-input" type="checkbox" id="rating2">
+                                <label class="form-check-label" for="rating2">
+                                    <i class="bi bi-star-fill text-warning"></i> 2 Star & Up
+                                </label>
+                            </div>
+                        </div>
+
+                        <hr>
+
+                        <!-- In Stock -->
+                        <div class="card-body">
+                            <h5 class="fw-bold mb-3">Availability</h5>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="inStock">
+                                <label class="form-check-label" for="inStock">In Stock Only</label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Products Grid -->
+                <div class="col-lg-9 col-md-8">
+                    <!-- Sorting & View Options -->
+                    <div class="row mb-4 align-items-center">
+                        <div class="col-md-6">
+                            <p class="text-muted mb-0">Showing <strong>12</strong> products</p>
+                        </div>
+                        <div class="col-md-6 text-md-end">
+                            <div class="d-flex gap-2 justify-content-md-end">
+                                <select class="form-select form-select-sm w-auto" id="sortBy">
+                                    <option value="featured">Featured</option>
+                                    <option value="price-low">Price: Low to High</option>
+                                    <option value="price-high">Price: High to Low</option>
+                                    <option value="rating">Highest Rated</option>
+                                    <option value="newest">Newest</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Products Grid -->
+                    <div class="row g-4" id="productsGrid">
+                        <!-- Product Card 1 -->
+                        <div class="col-lg-4 col-md-6 col-sm-12">
+                            <div class="product-card">
+                                <div class="product-image">
+                                    <img src="images/leather_bag.jfif" alt="Premium Leather Bag" class="img-fluid">
+                                    <div class="wishlist-icon">
+                                        <i class="bi bi-heart"></i>
+                                    </div>
+                                    <span class="badge bg-danger">Sale -30%</span>
+                                </div>
+                                <div class="product-info">
+                                    <h5 class="product-title">Premium Leather Bag</h5>
+                                    <div class="rating mb-2">
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-half"></i>
+                                        <span class="ms-2 text-muted small">(128)</span>
+                                    </div>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <div>
+                                            <span class="price text-primary-custom fw-bold">$89.99</span>
+                                            <span class="original-price">$129.99</span>
+                                        </div>
+                                    </div>
+                                    <a href="product-detail.html" class="btn btn-primary-custom w-100 mt-3">
+                                        <i class="bi bi-eye"></i> View Details
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product Card 2 -->
+                        <div class="col-lg-4 col-md-6 col-sm-12">
+                            <div class="product-card">
+                                <div class="product-image">
+                                    <img src="images/smart_watch.jfif" alt="Smart Watch Pro" class="img-fluid">
+                                    <div class="wishlist-icon">
+                                        <i class="bi bi-heart"></i>
+                                    </div>
+                                    <span class="badge bg-success">New</span>
+                                </div>
+                                <div class="product-info">
+                                    <h5 class="product-title">Smart Watch Pro</h5>
+                                    <div class="rating mb-2">
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <span class="ms-2 text-muted small">(256)</span>
+                                    </div>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <div>
+                                            <span class="price text-primary-custom fw-bold">$199.99</span>
+                                        </div>
+                                    </div>
+                                    <a href="product-detail.html" class="btn btn-primary-custom w-100 mt-3">
+                                        <i class="bi bi-eye"></i> View Details
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product Card 3 -->
+                        <div class="col-lg-4 col-md-6 col-sm-12">
+                            <div class="product-card">
+                                <div class="product-image">
+                                    <img src="images/headphones.webp" alt="Wireless Headphones" class="img-fluid">
+                                    <div class="wishlist-icon">
+                                        <i class="bi bi-heart"></i>
+                                    </div>
+                                </div>
+                                <div class="product-info">
+                                    <h5 class="product-title">Wireless Headphones</h5>
+                                    <div class="rating mb-2">
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star"></i>
+                                        <span class="ms-2 text-muted small">(89)</span>
+                                    </div>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <div>
+                                            <span class="price text-primary-custom fw-bold">$149.99</span>
+                                        </div>
+                                    </div>
+                                    <a href="product-detail.html" class="btn btn-primary-custom w-100 mt-3">
+                                        <i class="bi bi-eye"></i> View Details
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product Card 4 -->
+                        <div class="col-lg-4 col-md-6 col-sm-12">
+                            <div class="product-card">
+                                <div class="product-image">
+                                    <img src="images/phoe.jfif" alt="Latest Smartphone" class="img-fluid">
+                                    <div class="wishlist-icon">
+                                        <i class="bi bi-heart"></i>
+                                    </div>
+                                    <span class="badge bg-warning text-dark">Hot</span>
+                                </div>
+                                <div class="product-info">
+                                    <h5 class="product-title">Latest Smartphone</h5>
+                                    <div class="rating mb-2">
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-half"></i>
+                                        <span class="ms-2 text-muted small">(512)</span>
+                                    </div>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <div>
+                                            <span class="price text-primary-custom fw-bold">$799.99</span>
+                                            <span class="original-price">$999.99</span>
+                                        </div>
+                                    </div>
+                                    <a href="product-detail.html" class="btn btn-primary-custom w-100 mt-3">
+                                        <i class="bi bi-eye"></i> View Details
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product Card 5 -->
+                        <div class="col-lg-4 col-md-6 col-sm-12">
+                            <div class="product-card">
+                                <div class="product-image">
+                                    <img src="images/camera.jfif" alt="Digital Camera 4K" class="img-fluid">
+                                    <div class="wishlist-icon">
+                                        <i class="bi bi-heart"></i>
+                                    </div>
+                                </div>
+                                <div class="product-info">
+                                    <h5 class="product-title">Digital Camera 4K</h5>
+                                    <div class="rating mb-2">
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star"></i>
+                                        <span class="ms-2 text-muted small">(134)</span>
+                                    </div>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <div>
+                                            <span class="price text-primary-custom fw-bold">$599.99</span>
+                                        </div>
+                                    </div>
+                                    <a href="product-detail.html" class="btn btn-primary-custom w-100 mt-3">
+                                        <i class="bi bi-eye"></i> View Details
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product Card 6 -->
+                        <div class="col-lg-4 col-md-6 col-sm-12">
+                            <div class="product-card">
+                                <div class="product-image">
+                                    <img src="images/laptop.jfif" alt="Gaming Laptop" class="img-fluid">
+                                    <div class="wishlist-icon">
+                                        <i class="bi bi-heart"></i>
+                                    </div>
+                                    <span class="badge bg-danger">Sale -25%</span>
+                                </div>
+                                <div class="product-info">
+                                    <h5 class="product-title">Gaming Laptop</h5>
+                                    <div class="rating mb-2">
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <span class="ms-2 text-muted small">(89)</span>
+                                    </div>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <div>
+                                            <span class="price text-primary-custom fw-bold">$1,199.99</span>
+                                            <span class="original-price">$1,599.99</span>
+                                        </div>
+                                    </div>
+                                    <a href="product-detail.html" class="btn btn-primary-custom w-100 mt-3">
+                                        <i class="bi bi-eye"></i> View Details
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product Card 7 -->
+                        <div class="col-lg-4 col-md-6 col-sm-12">
+                            <div class="product-card">
+                                <div class="product-image">
+                                    <img src="images/gaming_console.jfif" alt="Gaming Console" class="img-fluid">
+                                    <div class="wishlist-icon">
+                                        <i class="bi bi-heart"></i>
+                                    </div>
+                                </div>
+                                <div class="product-info">
+                                    <h5 class="product-title">Gaming Console</h5>
+                                    <div class="rating mb-2">
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <span class="ms-2 text-muted small">(203)</span>
+                                    </div>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <div>
+                                            <span class="price text-primary-custom fw-bold">$499.99</span>
+                                        </div>
+                                    </div>
+                                    <a href="product-detail.html" class="btn btn-primary-custom w-100 mt-3">
+                                        <i class="bi bi-eye"></i> View Details
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product Card 8 -->
+                        <div class="col-lg-4 col-md-6 col-sm-12">
+                            <div class="product-card">
+                                <div class="product-image">
+                                    <img src="images/speaker.jfif" alt="Bluetooth Speaker" class="img-fluid">
+                                    <div class="wishlist-icon">
+                                        <i class="bi bi-heart"></i>
+                                    </div>
+                                    <span class="badge bg-info">Trending</span>
+                                </div>
+                                <div class="product-info">
+                                    <h5 class="product-title">Bluetooth Speaker</h5>
+                                    <div class="rating mb-2">
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-half"></i>
+                                        <span class="ms-2 text-muted small">(167)</span>
+                                    </div>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <div>
+                                            <span class="price text-primary-custom fw-bold">$79.99</span>
+                                        </div>
+                                    </div>
+                                    <a href="product-detail.html" class="btn btn-primary-custom w-100 mt-3">
+                                        <i class="bi bi-eye"></i> View Details
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product Card 9 -->
+                        <div class="col-lg-4 col-md-6 col-sm-12">
+                            <div class="product-card">
+                                <div class="product-image">
+                                    <img src="images/keyboard.jfif" alt="Mechanical Keyboard" class="img-fluid">
+                                    <div class="wishlist-icon">
+                                        <i class="bi bi-heart"></i>
+                                    </div>
+                                </div>
+                                <div class="product-info">
+                                    <h5 class="product-title">Mechanical Keyboard</h5>
+                                    <div class="rating mb-2">
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star"></i>
+                                        <span class="ms-2 text-muted small">(95)</span>
+                                    </div>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <div>
+                                            <span class="price text-primary-custom fw-bold">$129.99</span>
+                                        </div>
+                                    </div>
+                                    <a href="product-detail.html" class="btn btn-primary-custom w-100 mt-3">
+                                        <i class="bi bi-eye"></i> View Details
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product Card 10 -->
+                        <div class="col-lg-4 col-md-6 col-sm-12">
+                            <div class="product-card">
+                                <div class="product-image">
+                                    <img src="images/mouser.jfif" alt="Gaming Mouse" class="img-fluid">
+                                    <div class="wishlist-icon">
+                                        <i class="bi bi-heart"></i>
+                                    </div>
+                                </div>
+                                <div class="product-info">
+                                    <h5 class="product-title">Gaming Mouse</h5>
+                                    <div class="rating mb-2">
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <span class="ms-2 text-muted small">(78)</span>
+                                    </div>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <div>
+                                            <span class="price text-primary-custom fw-bold">$59.99</span>
+                                        </div>
+                                    </div>
+                                    <a href="product-detail.html" class="btn btn-primary-custom w-100 mt-3">
+                                        <i class="bi bi-eye"></i> View Details
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product Card 11 -->
+                        <div class="col-lg-4 col-md-6 col-sm-12">
+                            <div class="product-card">
+                                    <div class="product-image">
+                                    <img src="images/tv.jfif" alt="4K Smart TV" class="img-fluid">
+                                    <div class="wishlist-icon">
+                                        <i class="bi bi-heart"></i>
+                                    </div>
+                                    <span class="badge bg-danger">Sale -20%</span>
+                                </div>
+                                <div class="product-info">
+                                    <h5 class="product-title">4K Smart TV</h5>
+                                    <div class="rating mb-2">
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-half"></i>
+                                        <span class="ms-2 text-muted small">(342)</span>
+                                    </div>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <div>
+                                            <span class="price text-primary-custom fw-bold">$599.99</span>
+                                            <span class="original-price">$749.99</span>
+                                        </div>
+                                    </div>
+                                    <a href="product-detail.html" class="btn btn-primary-custom w-100 mt-3">
+                                        <i class="bi bi-eye"></i> View Details
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product Card 12 -->
+                        
+                    </div>
+
+                    <!-- Pagination -->
+                    <nav aria-label="Page navigation" class="mt-5">
+                        <ul class="pagination justify-content-center">
+                            <li class="page-item">
+                                <a class="page-link" href="#">Previous</a>
+                            </li>
+                            <li class="page-item active">
+                                <a class="page-link" href="#">1</a>
+                            </li>
+                            <li class="page-item">
+                                <a class="page-link" href="#">2</a>
+                            </li>
+                            <li class="page-item">
+                                <a class="page-link" href="#">3</a>
+                            </li>
+                            <li class="page-item">
+                                <a class="page-link" href="#">Next</a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row g-4 mb-4">
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="fw-bold mb-3">About NoorCart</h5>
+                    <p class="text-muted small">Premium e-commerce platform offering the finest selection of products with exceptional customer service.</p>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="fw-bold mb-3">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="products.html" class="text-muted text-decoration-none small">Products</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none small">About Us</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none small">Contact</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none small">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="fw-bold mb-3">Support</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-muted text-decoration-none small">Help Center</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none small">Shipping Info</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none small">Returns</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none small">Track Order</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="fw-bold mb-3">Contact Info</h5>
+                    <p class="text-muted small mb-2">
+                        <i class="bi bi-telephone"></i> +1 (555) 123-4567
+                    </p>
+                    <p class="text-muted small mb-2">
+                        <i class="bi bi-envelope"></i> support@noorcart.com
+                    </p>
+                </div>
+            </div>
+            <hr class="border-secondary">
+            <div class="text-center text-muted small">
+                <p>&copy; 2026 ShopZen. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NoorCart - Project Documentation</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <style>
+        :root {
+            --bg-dark: #0A1F44;
+            --bg-primary: #132F5E;
+            --color-gold: #F5B700;
+        }
+        body {
+            background: linear-gradient(135deg, var(--bg-dark) 0%, var(--bg-primary) 100%);
+            color: white;
+            min-height: 100vh;
+        }
+        .hero {
+            padding: 60px 0;
+            text-align: center;
+        }
+        .card {
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 12px;
+            backdrop-filter: blur(10px);
+            color: white;
+        }
+        .page-link {
+            background: var(--color-gold);
+            color: #1a1a1a;
+            border: none;
+            border-radius: 8px;
+            margin: 5px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        .page-link:hover {
+            background: #e0a200;
+            transform: translateY(-2px);
+        }
+        .feature-icon {
+            font-size: 3rem;
+            color: var(--color-gold);
+            margin-bottom: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="py-4 border-bottom" style="border-color: rgba(255, 255, 255, 0.1);">
+        <div class="container text-center">
+            <h1 class="display-4 fw-bold mb-2">
+                <i class="bi bi-cart-fill" style="color: var(--color-gold);"></i> NoorCart
+            </h1>
+            <p class="lead" style="color: rgba(255, 255, 255, 0.9);">Premium E-Commerce Platform | Version 1.0</p>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <div class="container py-5">
+        <!-- Welcome Section -->
+        <section class="hero mb-5">
+            <h2 class="mb-4">Welcome to NoorCart Documentation</h2>
+            <p class="lead" style="color: rgba(255, 255, 255, 0.9);">
+                A complete, responsive e-commerce website with modern design and full functionality
+            </p>
+        </section>
+
+        <!-- Quick Links -->
+        <section class="mb-5">
+            <div class="row align-items-center mb-4">
+                <div class="col-lg-8">
+                    <h3 class="mb-3">📄 Project Pages</h3>
+                    <p style="color: rgba(255, 255, 255, 0.9);">Click any page link below to explore the website</p>
+                </div>
+            </div>
+
+            <div class="row g-3 mb-5">
+                <!-- Home Page -->
+                <div class="col-lg-6">
+                    <div class="card p-4">
+                        <div class="feature-icon">
+                            <i class="bi bi-house-fill"></i>
+                        </div>
+                        <h5 class="card-title mb-3">Home Page</h5>
+                        <p class="card-text" style="color: rgba(255, 255, 255, 0.8);">Hero section with featured products, services, and newsletter signup</p>
+                        <a href="index.html" class="btn page-link">Visit Home Page</a>
+                    </div>
+                </div>
+
+                <!-- Products Page -->
+                <div class="col-lg-6">
+                    <div class="card p-4">
+                        <div class="feature-icon">
+                            <i class="bi bi-box-seam"></i>
+                        </div>
+                        <h5 class="card-title mb-3">Products Catalog</h5>
+                        <p class="card-text" style="color: rgba(255, 255, 255, 0.8);">Browse 12 products with filters, search, and sorting options</p>
+                        <a href="products.html" class="btn page-link">View Products</a>
+                    </div>
+                </div>
+
+                <!-- Product Details -->
+                <div class="col-lg-6">
+                    <div class="card p-4">
+                        <div class="feature-icon">
+                            <i class="bi bi-zoom-in"></i>
+                        </div>
+                        <h5 class="card-title mb-3">Product Details</h5>
+                        <p class="card-text" style="color: rgba(255, 255, 255, 0.8);">Detailed product view with specs, reviews, and related items</p>
+                        <a href="product-detail.html" class="btn page-link">View Sample Product</a>
+                    </div>
+                </div>
+
+                <!-- Shopping Cart -->
+                <div class="col-lg-6">
+                    <div class="card p-4">
+                        <div class="feature-icon">
+                            <i class="bi bi-bag-check"></i>
+                        </div>
+                        <h5 class="card-title mb-3">Shopping Cart</h5>
+                        <p class="card-text" style="color: rgba(255, 255, 255, 0.8);">Cart management with order summary and checkout options</p>
+                        <a href="cart.html" class="btn page-link">View Cart</a>
+                    </div>
+                </div>
+
+                <!-- Authentication -->
+                <div class="col-lg-6">
+                    <div class="card p-4">
+                        <div class="feature-icon">
+                            <i class="bi bi-lock"></i>
+                        </div>
+                        <h5 class="card-title mb-3">Login & Signup</h5>
+                        <p class="card-text" style="color: rgba(255, 255, 255, 0.8);">User authentication with login and registration forms</p>
+                        <a href="login-signup.html" class="btn page-link">View Auth Pages</a>
+                    </div>
+                </div>
+
+                <!-- Admin Dashboard -->
+                <div class="col-lg-6">
+                    <div class="card p-4">
+                        <div class="feature-icon">
+                            <i class="bi bi-speedometer2"></i>
+                        </div>
+                        <h5 class="card-title mb-3">Admin Dashboard</h5>
+                        <p class="card-text" style="color: rgba(255, 255, 255, 0.8);">Complete admin panel with analytics, orders, and inventory</p>
+                        <a href="admin-dashboard.html" class="btn page-link">Visit Admin Panel</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="mb-5">
+            <h3 class="mb-4">✨ Key Features</h3>
+            <div class="row g-3">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card p-4 text-center">
+                        <div class="feature-icon">
+                            <i class="bi bi-palette"></i>
+                        </div>
+                        <h6 class="card-title">Modern Design</h6>
+                        <p class="card-text small" style="color: rgba(255, 255, 255, 0.8);">Midnight Blue & Gold theme with card-based layout</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card p-4 text-center">
+                        <div class="feature-icon">
+                            <i class="bi bi-phone"></i>
+                        </div>
+                        <h6 class="card-title">Responsive</h6>
+                        <p class="card-text small" style="color: rgba(255, 255, 255, 0.8);">Works on mobile, tablet, and desktop</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card p-4 text-center">
+                        <div class="feature-icon">
+                            <i class="bi bi-moon"></i>
+                        </div>
+                        <h6 class="card-title">Dark Mode</h6>
+                        <p class="card-text small" style="color: rgba(255, 255, 255, 0.8);">Toggle between light and dark themes</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card p-4 text-center">
+                        <div class="feature-icon">
+                            <i class="bi bi-search"></i>
+                        </div>
+                        <h6 class="card-title">Search & Filter</h6>
+                        <p class="card-text small" style="color: rgba(255, 255, 255, 0.8);">Advanced search and filtering options</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card p-4 text-center">
+                        <div class="feature-icon">
+                            <i class="bi bi-heart"></i>
+                        </div>
+                        <h6 class="card-title">Wishlist</h6>
+                        <p class="card-text small" style="color: rgba(255, 255, 255, 0.8);">Save favorite items to wishlist</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card p-4 text-center">
+                        <div class="feature-icon">
+                            <i class="bi bi-graph-up"></i>
+                        </div>
+                        <h6 class="card-title">Analytics</h6>
+                        <p class="card-text small" style="color: rgba(255, 255, 255, 0.8);">Complete admin analytics & reports</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Project Structure -->
+        <section class="mb-5">
+            <h3 class="mb-4">📁 Project Structure</h3>
+            <div class="card p-4">
+                <pre style="color: var(--color-gold); white-space: pre-wrap; word-wrap: break-word;"><code>NoorCart/
+├── index.html                    # Home page
+├── products.html                 # Products catalog
+├── product-detail.html           # Single product page
+├── cart.html                     # Shopping cart
+├── login-signup.html             # Authentication
+├── admin-dashboard.html          # Admin panel
+├── README.md                     # Documentation
+├── PAGES.html                    # This file
+│
+├── css/
+│   ├── style.css                # Main stylesheet (900+ lines)
+│   └── admin.css                # Admin dashboard styles
+│
+├── js/
+│   └── main.js                  # JavaScript functionality (400+ lines)
+│
+└── assets/                      # Images & resources folder</code></pre>
+            </div>
+        </section>
+
+        <!-- Technologies Section -->
+        <section class="mb-5">
+            <h3 class="mb-4">💻 Technologies Used</h3>
+            <div class="row g-3">
+                <div class="col-md-6">
+                    <div class="card p-4">
+                        <h6 class="card-title mb-3">Frontend</h6>
+                        <ul style="color: rgba(255, 255, 255, 0.9); padding-left: 1.5rem;">
+                            <li>HTML5</li>
+                            <li>CSS3 (with variables)</li>
+                            <li>Bootstrap 5</li>
+                            <li>Vanilla JavaScript</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="card p-4">
+                        <h6 class="card-title mb-3">Libraries</h6>
+                        <ul style="color: rgba(255, 255, 255, 0.9); padding-left: 1.5rem;">
+                            <li>Bootstrap Icons</li>
+                            <li>Google Fonts (Poppins, Roboto)</li>
+                            <li>Chart.js</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Color Palette -->
+        <section class="mb-5">
+            <h3 class="mb-4">🎨 Color Palette</h3>
+            <div class="row g-3 text-center">
+                <div class="col-md-3">
+                    <div style="background: #0A1F44; padding: 40px; border-radius: 8px; margin-bottom: 10px;"></div>
+                    <p>Dark Background<br><code>#0A1F44</code></p>
+                </div>
+                <div class="col-md-3">
+                    <div style="background: #132F5E; padding: 40px; border-radius: 8px; margin-bottom: 10px;"></div>
+                    <p>Primary Blue<br><code>#132F5E</code></p>
+                </div>
+                <div class="col-md-3">
+                    <div style="background: #F5B700; padding: 40px; border-radius: 8px; margin-bottom: 10px;"></div>
+                    <p style="color: #1a1a1a;">Gold Accent<br><code>#F5B700</code></p>
+                </div>
+                <div class="col-md-3">
+                    <div style="background: #ffffff; padding: 40px; border-radius: 8px; margin-bottom: 10px; border: 1px solid #ddd;"></div>
+                    <p style="color: #1a1a1a;">White<br><code>#FFFFFF</code></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Getting Started -->
+        <section class="mb-5">
+            <h3 class="mb-4">🚀 Getting Started</h3>
+            <div class="card p-4">
+                <h6 class="mb-3">Quick Start Guide</h6>
+                <ol style="color: rgba(255, 255, 255, 0.9);">
+                    <li>Open <strong>index.html</strong> in your web browser</li>
+                    <li>Explore the website using the navigation menu</li>
+                    <li>Toggle dark mode with the moon icon in the navbar</li>
+                    <li>Add products to cart and wishlist</li>
+                    <li>View the admin dashboard for analytics</li>
+                    <li>Test all features and interactions</li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- Customization Tips -->
+        <section class="mb-5">
+            <h3 class="mb-4">✏️ Customization Tips</h3>
+            <div class="card p-4">
+                <ul style="color: rgba(255, 255, 255, 0.9);">
+                    <li><strong>Colors:</strong> Edit CSS variables in style.css</li>
+                    <li><strong>Fonts:</strong> Change Google Fonts link in HTML head</li>
+                    <li><strong>Logo:</strong> Replace brand text with your logo</li>
+                    <li><strong>Products:</strong> Duplicate and modify product cards</li>
+                    <li><strong>Images:</strong> Add your product images in assets folder</li>
+                    <li><strong>Content:</strong> Update text throughout HTML files</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Code Statistics -->
+        <section class="mb-5">
+            <h3 class="mb-4">📊 Code Statistics</h3>
+            <div class="row g-3">
+                <div class="col-md-4">
+                    <div class="card p-4 text-center">
+                        <div style="font-size: 2rem; color: var(--color-gold); font-weight: bold;">6</div>
+                        <p style="color: rgba(255, 255, 255, 0.9);">HTML Pages</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card p-4 text-center">
+                        <div style="font-size: 2rem; color: var(--color-gold); font-weight: bold;">2</div>
+                        <p style="color: rgba(255, 255, 255, 0.9);">CSS Files</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card p-4 text-center">
+                        <div style="font-size: 2rem; color: var(--color-gold); font-weight: bold;">1</div>
+                        <p style="color: rgba(255, 255, 255, 0.9);">JavaScript File</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Browser Support -->
+        <section class="mb-5">
+            <h3 class="mb-4">🌐 Browser Support</h3>
+            <div class="card p-4">
+                <div class="row text-center">
+                    <div class="col-6 col-md-3 mb-3">
+                        <i class="bi bi-browser-chrome" style="font-size: 2rem; color: var(--color-gold);"></i>
+                        <p style="color: rgba(255, 255, 255, 0.9);" class="small mt-2">Chrome</p>
+                    </div>
+                    <div class="col-6 col-md-3 mb-3">
+                        <i class="bi bi-browser-firefox" style="font-size: 2rem; color: var(--color-gold);"></i>
+                        <p style="color: rgba(255, 255, 255, 0.9);" class="small mt-2">Firefox</p>
+                    </div>
+                    <div class="col-6 col-md-3 mb-3">
+                        <i class="bi bi-browser-safari" style="font-size: 2rem; color: var(--color-gold);"></i>
+                        <p style="color: rgba(255, 255, 255, 0.9);" class="small mt-2">Safari</p>
+                    </div>
+                    <div class="col-6 col-md-3 mb-3">
+                        <i class="bi bi-phone" style="font-size: 2rem; color: var(--color-gold);"></i>
+                        <p style="color: rgba(255, 255, 255, 0.9);" class="small mt-2">Mobile</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <section class="text-center py-5 border-top" style="border-color: rgba(255, 255, 255, 0.1);">
+            <h4 class="mb-4">Ready to Get Started?</h4>
+            <a href="index.html" class="btn page-link btn-lg">
+                <i class="bi bi-house-fill"></i> Go to Home Page
+            </a>
+            <p class="mt-4" style="color: rgba(255, 255, 255, 0.7);">
+                Designed & Built with ❤️ | NoorCart v1.0 | 2026
+            </p>
+        </section>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
